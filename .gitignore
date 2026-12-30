@@ -1,0 +1,20 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# PyInstaller build outputs
+build/
+dist/
+*.spec
+
+# User data (kept locally beside the app/exe)
+data/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
