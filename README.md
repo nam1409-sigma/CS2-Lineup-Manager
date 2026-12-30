@@ -2,7 +2,7 @@
 
 A lightweight, offline-first desktop application for **Counter-Strike 2** players to manually create, organize, browse, and share custom grenade lineups with step-by-step screenshots and interactive radar map pins.
 
-Built with **Python**, **PySide6**, and **PyInstaller**, with no background GSI service or external servers required.
+Built with **Python**, **PySide6**, and **PyInstaller**, with no background service or external servers required.
 
 ## Features
 
