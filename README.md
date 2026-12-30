@@ -29,7 +29,8 @@ CS2 lineup/
 ## Quick Start (Development)
 
 ```powershell
-cd "D:\Project\CS2 lineup"
+git clone https://github.com/nam1409-sigma/CS2-Lineup-Manager.git
+cd CS2-Lineup-Manager
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
