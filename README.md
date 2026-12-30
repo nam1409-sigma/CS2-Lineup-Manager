@@ -63,3 +63,7 @@ After building:
 
 - **Export:** Select a lineup (or batch of lineups) and export to a `.zip` file containing `manifest.json`, metadata, `map_pin` coordinates, and referenced images.
 - **Import:** Use **Import** and select a `.zip` bundle; conflicting IDs/filenames are safely renamed so existing lineups are preserved.
+
+## Credits & Acknowledgements
+
+- **Radar Maps & Callouts:** Map radar images in `assets/` are based on the CS2 callout maps shared in [this r/GlobalOffensive post](https://www.reddit.com/r/GlobalOffensive/comments/15rox1n/cs2_callouts_for_every_defuse_map_in_the_game/) (created by **leftOver** / **u/leftover_high**). All rights to the original map artwork and game assets belong to Valve and the respective creator.
